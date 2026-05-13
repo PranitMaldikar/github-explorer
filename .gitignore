@@ -1,0 +1,31 @@
+# ── .NET ─────────────────────────────────────────────────────────────────────
+bin/
+obj/
+out/
+[Dd]ebug/
+[Rr]elease/
+*.user
+*.suo
+.vs/
+.vscode/
+*.swp
+
+# User secrets are stored outside the repo; this guards accidental commits.
+appsettings.*.local.json
+secrets.json
+
+# ── Node / Vite ──────────────────────────────────────────────────────────────
+node_modules/
+dist/
+dist-ssr/
+.env
+.env.local
+.env.*.local
+*.local
+.vite/
+
+# ── Misc ─────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.log
+.idea/
